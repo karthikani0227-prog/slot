@@ -27,7 +27,7 @@ Add your course schedule using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-```html
+```
 <!DOCTYPE html>
 <html> 
 <head>
@@ -136,7 +136,7 @@ Execute the program using runserver command.
 
 ## OUTPUT
 <img width="1920" height="1080" alt="web" src="https://github.com/user-attachments/assets/57b363b7-1388-48f8-a8b7-6245beb2c805" />
-
-
+![alt text](<Screenshot 2026-12-03 212624.png>)
+c:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-12-03 212640.png
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
