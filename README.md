@@ -1,4 +1,4 @@
-# Ex03 Time Table
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 212640" src="https://github.com/user-attachments/assets/ba72921b-d4aa-40d1-81dd-e7b20285d8de" /># Ex03 Time Table
 ## Date: 30-11-2026
 
 ## AIM
@@ -135,8 +135,10 @@ Execute the program using runserver command.
 ```
 
 ## OUTPUT
-<img width="1920" height="1080" alt="web" src="https://github.com/user-attachments/assets/57b363b7-1388-48f8-a8b7-6245beb2c805" />
-![alt text](<Screenshot 2026-12-03 212624.png>)
-c:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-12-03 212640.png
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 212624" src="https://github.com/user-attachments/assets/b01dd9a9-39e8-491b-9d51-44d6716a9237" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 212640" src="https://github.com/user-attachments/assets/f9b3dbbf-1563-4c76-8018-4c0fd6368000" />
+
+
+
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
